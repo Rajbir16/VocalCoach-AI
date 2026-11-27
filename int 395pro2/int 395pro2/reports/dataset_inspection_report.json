@@ -1,0 +1,180 @@
+{
+  "file_inventory": {
+    "total_files": 5246,
+    "extension_counts": {
+      ".CSV": 1,
+      ".WAV": 5245
+    }
+  },
+  "csv_metadata": {
+    "path": "archive\\iot_spoken_english_dataset.csv",
+    "total_records": 5245,
+    "total_columns": 16,
+    "columns": [
+      "speaker_id",
+      "audio_id",
+      "age",
+      "gender",
+      "device_type",
+      "environment",
+      "noise_level",
+      "mfcc_mean",
+      "mfcc_std",
+      "pitch",
+      "energy",
+      "accuracy",
+      "fluency",
+      "prosodic",
+      "completeness",
+      "final_score"
+    ],
+    "missing_values": {
+      "speaker_id": 0,
+      "audio_id": 0,
+      "age": 0,
+      "gender": 0,
+      "device_type": 0,
+      "environment": 0,
+      "noise_level": 0,
+      "mfcc_mean": 0,
+      "mfcc_std": 0,
+      "pitch": 0,
+      "energy": 0,
+      "accuracy": 0,
+      "fluency": 0,
+      "prosodic": 0,
+      "completeness": 0,
+      "final_score": 0
+    },
+    "duplicate_rows": 0,
+    "duplicate_audio_ids": 0,
+    "unique_speakers": 250,
+    "audio_id_range": [
+      "AUD00001",
+      "AUD05245"
+    ],
+    "speaker_id_range": [
+      "SPK001",
+      "SPK250"
+    ]
+  },
+  "target_distributions": {
+    "accuracy": {
+      "unique_values": 4,
+      "min": 5.0,
+      "max": 8.0,
+      "mean": 5.893803622497617,
+      "std": 0.7265070369770078,
+      "value_counts": {
+        "5": 1671,
+        "6": 2481,
+        "7": 1072,
+        "8": 21
+      }
+    },
+    "fluency": {
+      "unique_values": 5,
+      "min": 4.0,
+      "max": 8.0,
+      "mean": 5.181887511916111,
+      "std": 0.9569768013530943,
+      "value_counts": {
+        "4": 1479,
+        "5": 1859,
+        "6": 1387,
+        "7": 514,
+        "8": 6
+      }
+    },
+    "prosodic": {
+      "unique_values": 3,
+      "min": 8.0,
+      "max": 10.0,
+      "mean": 9.579599618684462,
+      "std": 0.614163052140596,
+      "value_counts": {
+        "8": 350,
+        "9": 1505,
+        "10": 3390
+      }
+    },
+    "completeness": {
+      "unique_values": 16,
+      "min": 0.85,
+      "max": 1.0,
+      "mean": 0.9255100095328883,
+      "std": 0.043759189346572316,
+      "value_counts": {
+        "0.85": 161,
+        "0.86": 348,
+        "0.87": 360,
+        "0.88": 328,
+        "0.89": 363,
+        "0.9": 346,
+        "0.91": 377,
+        "0.92": 343,
+        "0.93": 353,
+        "0.94": 329,
+        "0.95": 356,
+        "0.96": 318,
+        "0.97": 346,
+        "0.98": 323,
+        "0.99": 396,
+        "1.0": 198
+      }
+    },
+    "final_score": {
+      "unique_values": 10,
+      "min": 5.67,
+      "max": 8.67,
+      "mean": 6.885182078169685,
+      "std": 0.5910880784926283,
+      "value_counts": {
+        "5.67": 184,
+        "6.0": 445,
+        "6.33": 801,
+        "6.67": 1044,
+        "7.0": 1034,
+        "7.33": 868,
+        "7.67": 590,
+        "8.0": 258,
+        "8.33": 18,
+        "8.67": 3
+      }
+    }
+  },
+  "scoring_relationship": {
+    "formula_verified": "(accuracy + fluency + prosodic) / 3.0",
+    "max_discrepancy": 0.0033333333333338544,
+    "is_deterministic_composite": true
+  },
+  "audio_inventory": {
+    "total_wav_files": 5245,
+    "speaker_folders_count": 250
+  },
+  "audio_quality": {
+    "sample_checked": 705,
+    "corrupted_files_found": 0,
+    "sample_rates": [
+      16000
+    ],
+    "channels": [
+      1
+    ],
+    "duration_min_sec": 1.59,
+    "duration_max_sec": 14.374,
+    "duration_mean_sec": 3.834493617021277,
+    "duration_median_sec": 3.423
+  },
+  "critical_verifications": {
+    "has_text_transcripts_in_dataset": false,
+    "transcript_files_found": [],
+    "has_question_ids": false,
+    "has_audio_path_column": false,
+    "speaker_attribute_consistency": {
+      "speaker_age_varies_per_spk": true,
+      "speaker_gender_varies_per_spk": true,
+      "speaker_device_varies_per_spk": true
+    }
+  }
+}

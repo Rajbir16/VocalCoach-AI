@@ -1,0 +1,27 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Large audio & raw datasets
+archive/
+data/raw/
+*.WAV
+*.wav
+*.mp3
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environments & IDEs
+.venv/
+venv/
+ENV/
+.vscode/
+.idea/
+
+# Testing & Caches
+.pytest_cache/
+.coverage
+htmlcov/
+

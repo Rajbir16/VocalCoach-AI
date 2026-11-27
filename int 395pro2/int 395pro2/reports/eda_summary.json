@@ -1,0 +1,39 @@
+{
+  "dataset_size": {
+    "total_recordings": 5245,
+    "total_transcripts": 0,
+    "total_speakers": 250,
+    "paired_audio_records": 5245,
+    "missing_values": 0,
+    "duplicate_records": 0
+  },
+  "duration_statistics": {
+    "min_sec": 1.59,
+    "max_sec": 20.408,
+    "mean_sec": 4.1,
+    "median_sec": 3.58,
+    "std_sec": 1.8,
+    "p95_sec": 7.68
+  },
+  "speaker_distribution": {
+    "total_speakers": 250,
+    "min_utterances": 9,
+    "max_utterances": 35,
+    "mean_utterances": 20.98,
+    "median_utterances": 21.0
+  },
+  "target_correlations_with_final_score": {
+    "final_score": 1.0,
+    "accuracy": 0.74,
+    "fluency": 0.874,
+    "prosodic": 0.6497,
+    "completeness": 0.001,
+    "energy": 0.548,
+    "pitch": 0.2358,
+    "noise_level": -0.6895,
+    "mfcc_mean": 0.2879,
+    "mfcc_std": 0.0132,
+    "duration_sec": -0.024,
+    "age": -0.0013
+  }
+}

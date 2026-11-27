@@ -1,0 +1,61 @@
+{
+  "regression": {
+    "Dummy_Mean_Baseline": {
+      "MAE": 0.5016,
+      "RMSE": 0.5974,
+      "R2": -0.0056
+    },
+    "Ridge_Regression": {
+      "MAE": 0.1415,
+      "RMSE": 0.175,
+      "R2": 0.9137
+    },
+    "Decision_Tree": {
+      "MAE": 0.0952,
+      "RMSE": 0.1556,
+      "R2": 0.9318
+    },
+    "Support_Vector_Regressor": {
+      "MAE": 0.1354,
+      "RMSE": 0.167,
+      "R2": 0.9215
+    },
+    "Random_Forest": {
+      "MAE": 0.0579,
+      "RMSE": 0.0993,
+      "R2": 0.9722
+    },
+    "Gradient_Boosting": {
+      "MAE": 0.0797,
+      "RMSE": 0.1077,
+      "R2": 0.9673
+    }
+  },
+  "classification": {
+    "Dummy_Majority_Baseline": {
+      "Accuracy": 0.3338,
+      "Macro_F1": 0.1001,
+      "Weighted_F1": 0.167
+    },
+    "Logistic_Regression": {
+      "Accuracy": 0.9832,
+      "Macro_F1": 0.7851,
+      "Weighted_F1": 0.9826
+    },
+    "Decision_Tree_Classifier": {
+      "Accuracy": 0.9897,
+      "Macro_F1": 0.9917,
+      "Weighted_F1": 0.9897
+    },
+    "Random_Forest_Classifier": {
+      "Accuracy": 0.9845,
+      "Macro_F1": 0.7881,
+      "Weighted_F1": 0.9839
+    },
+    "Gradient_Boosting_Classifier": {
+      "Accuracy": 0.9948,
+      "Macro_F1": 0.9959,
+      "Weighted_F1": 0.9948
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "phase": "Phase 8 \u2014 SHAP Explainability",
+  "explainer_type": "TreeExplainer",
+  "model": "Tuned Random Forest Regressor",
+  "test_samples": 763,
+  "feature_importance_ranking": [
+    {
+      "feature": "clarity_index",
+      "rf_importance": 0.7767,
+      "mean_abs_shap": 0.3953
+    },
+    {
+      "feature": "mfcc_mean",
+      "rf_importance": 0.098,
+      "mean_abs_shap": 0.1551
+    },
+    {
+      "feature": "pitch",
+      "rf_importance": 0.0869,
+      "mean_abs_shap": 0.1271
+    },
+    {
+      "feature": "snr_proxy",
+      "rf_importance": 0.0198,
+      "mean_abs_shap": 0.0434
+    },
+    {
+      "feature": "noise_level",
+      "rf_importance": 0.0054,
+      "mean_abs_shap": 0.0111
+    },
+    {
+      "feature": "energy",
+      "rf_importance": 0.0029,
+      "mean_abs_shap": 0.0044
+    },
+    {
+      "feature": "pitch_energy_ratio",
+      "rf_importance": 0.0024,
+      "mean_abs_shap": 0.0023
+    },
+    {
+      "feature": "mfcc_spread",
+      "rf_importance": 0.0012,
+      "mean_abs_shap": 0.0015
+    },
+    {
+      "feature": "completeness",
+      "rf_importance": 0.0011,
+      "mean_abs_shap": 0.001
+    },
+    {
+      "feature": "mfcc_std",
+      "rf_importance": 0.0011,
+      "mean_abs_shap": 0.0009
+    },
+    {
+      "feature": "pace_proxy",
+      "rf_importance": 0.0013,
+      "mean_abs_shap": 0.0008
+    },
+    {
+      "feature": "duration_sec",
+      "rf_importance": 0.0012,
+      "mean_abs_shap": 0.0006
+    },
+    {
+      "feature": "age",
+      "rf_importance": 0.0009,
+      "mean_abs_shap": 0.0006
+    },
+    {
+      "feature": "gender_M",
+      "rf_importance": 0.0002,
+      "mean_abs_shap": 0.0002
+    },
+    {
+      "feature": "device_mobile",
+      "rf_importance": 0.0002,
+      "mean_abs_shap": 0.0002
+    },
+    {
+      "feature": "env_home",
+      "rf_importance": 0.0002,
+      "mean_abs_shap": 0.0002
+    },
+    {
+      "feature": "env_lab",
+      "rf_importance": 0.0002,
+      "mean_abs_shap": 0.0002
+    },
+    {
+      "feature": "env_outdoor",
+      "rf_importance": 0.0002,
+      "mean_abs_shap": 0.0002
+    }
+  ],
+  "top_3_features": [
+    "clarity_index",
+    "mfcc_mean",
+    "pitch"
+  ],
+  "expected_value": 6.87449805334978
+}

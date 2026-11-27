@@ -1,0 +1,163 @@
+{
+  "dataset_name": "AI Communication & Spoken English Master Dataset",
+  "total_records": 5245,
+  "total_features": 26,
+  "columns": {
+    "response_id": {
+      "dtype": "str",
+      "sample_value": "AUD00001",
+      "missing_count": 0,
+      "unique_count": 5245
+    },
+    "speaker_id": {
+      "dtype": "str",
+      "sample_value": "SPK103",
+      "missing_count": 0,
+      "unique_count": 250
+    },
+    "question_id": {
+      "dtype": "str",
+      "sample_value": "Q_UNASSIGNED",
+      "missing_count": 0,
+      "unique_count": 1
+    },
+    "audio_path": {
+      "dtype": "str",
+      "sample_value": "archive/WAVE/WAVE/SPEAKER0001/000010011.WAV",
+      "missing_count": 0,
+      "unique_count": 5245
+    },
+    "duration_sec": {
+      "dtype": "float64",
+      "sample_value": "2.58",
+      "missing_count": 0,
+      "unique_count": 2453
+    },
+    "sample_rate": {
+      "dtype": "int64",
+      "sample_value": "16000",
+      "missing_count": 0,
+      "unique_count": 1
+    },
+    "channels": {
+      "dtype": "int64",
+      "sample_value": "1",
+      "missing_count": 0,
+      "unique_count": 1
+    },
+    "transcript": {
+      "dtype": "str",
+      "sample_value": "[NO_NATIVE_TRANSCRIPT]",
+      "missing_count": 0,
+      "unique_count": 1
+    },
+    "transcript_source": {
+      "dtype": "str",
+      "sample_value": "not_provided",
+      "missing_count": 0,
+      "unique_count": 1
+    },
+    "dataset_source": {
+      "dtype": "str",
+      "sample_value": "Kaggle Spoken English Assessment Dataset (IoT Spoken English)",
+      "missing_count": 0,
+      "unique_count": 1
+    },
+    "original_proficiency_label": {
+      "dtype": "float64",
+      "sample_value": "7.0",
+      "missing_count": 0,
+      "unique_count": 10
+    },
+    "label_type": {
+      "dtype": "str",
+      "sample_value": "continuous_score",
+      "missing_count": 0,
+      "unique_count": 1
+    },
+    "age": {
+      "dtype": "int64",
+      "sample_value": "23",
+      "missing_count": 0,
+      "unique_count": 8
+    },
+    "gender": {
+      "dtype": "str",
+      "sample_value": "M",
+      "missing_count": 0,
+      "unique_count": 2
+    },
+    "device_type": {
+      "dtype": "str",
+      "sample_value": "iot_mic",
+      "missing_count": 0,
+      "unique_count": 2
+    },
+    "environment": {
+      "dtype": "str",
+      "sample_value": "home",
+      "missing_count": 0,
+      "unique_count": 4
+    },
+    "noise_level": {
+      "dtype": "float64",
+      "sample_value": "0.27",
+      "missing_count": 0,
+      "unique_count": 301
+    },
+    "mfcc_mean": {
+      "dtype": "float64",
+      "sample_value": "0.564",
+      "missing_count": 0,
+      "unique_count": 201
+    },
+    "mfcc_std": {
+      "dtype": "float64",
+      "sample_value": "0.11",
+      "missing_count": 0,
+      "unique_count": 71
+    },
+    "pitch": {
+      "dtype": "int64",
+      "sample_value": "191",
+      "missing_count": 0,
+      "unique_count": 80
+    },
+    "energy": {
+      "dtype": "float64",
+      "sample_value": "0.775",
+      "missing_count": 0,
+      "unique_count": 251
+    },
+    "accuracy": {
+      "dtype": "int64",
+      "sample_value": "6",
+      "missing_count": 0,
+      "unique_count": 4
+    },
+    "fluency": {
+      "dtype": "int64",
+      "sample_value": "6",
+      "missing_count": 0,
+      "unique_count": 5
+    },
+    "prosodic": {
+      "dtype": "int64",
+      "sample_value": "9",
+      "missing_count": 0,
+      "unique_count": 3
+    },
+    "completeness": {
+      "dtype": "float64",
+      "sample_value": "0.88",
+      "missing_count": 0,
+      "unique_count": 16
+    },
+    "final_score": {
+      "dtype": "float64",
+      "sample_value": "7.0",
+      "missing_count": 0,
+      "unique_count": 10
+    }
+  }
+}

@@ -1,0 +1,59 @@
+[
+  {
+    "timestamp": "2026-11-25T10:10:15.530180",
+    "predicted_score": 8.94,
+    "session_type": "Text Assessment",
+    "question": "Tell me about yourself and walk me through your background.",
+    "response_text": "Hello, I am a Computer Science graduate specializing in Machine Learning and Software Engineering. Over the past three years, I have built production-grade full-stack systems and automated evaluation pipelines, including an AI-driven interview coach using Scikit-Learn and Streamlit. I am passionate about solving practical engineering challenges, and I am eager to bring my problem-solving skills to your team.",
+    "grammar_score": 100,
+    "overall_assessment": "Good \u2014 minor areas for improvement identified.",
+    "proficiency_level": "intermediate",
+    "strengths": [
+      "Good vocal clarity \u2014 your speech is clear and easy to understand.",
+      "Strong voice projection \u2014 confident and audible delivery.",
+      "Clean recording environment \u2014 low background noise.",
+      "Low filler word usage \u2014 fluent and confident delivery.",
+      "Rich vocabulary \u2014 diverse and professional word choices.",
+      "Good STAR structure \u2014 well-organized interview response."
+    ],
+    "num_issues_found": 2,
+    "recommendations": [
+      {
+        "key": "long_response",
+        "category": "Response Conciseness",
+        "severity": "low",
+        "finding": "Your response is quite long \u2014 may lose the interviewer's attention.",
+        "advice": [
+          "Edit your responses to stay under 2 minutes.",
+          "Lead with your conclusion, then provide supporting details.",
+          "Practice the 'headline first' technique \u2014 state your main point immediately.",
+          "Remove tangential stories that don't directly answer the question."
+        ],
+        "exercise": "Take your longest answer and cut it to 90 seconds without losing key information."
+      },
+      {
+        "key": "speaking_too_slow",
+        "category": "Speaking Pace",
+        "severity": "low",
+        "finding": "Your speaking pace is slower than typical \u2014 may seem hesitant.",
+        "advice": [
+          "Practice reading aloud to increase fluency.",
+          "Reduce pauses between sentences \u2014 connect ideas smoothly.",
+          "Prepare and rehearse answers to common questions.",
+          "Focus on confidence \u2014 slow speech can signal uncertainty."
+        ],
+        "exercise": "Practice delivering a prepared answer at gradually increasing speeds."
+      }
+    ],
+    "feature_values_analyzed": {
+      "clarity_index": 0.65,
+      "energy": 0.6,
+      "noise_level": 0.1,
+      "duration_sec": 90.0,
+      "filler_word_ratio": 0.0,
+      "vocabulary_diversity": 0.8276,
+      "star_score": 0.75,
+      "speaking_pace_wpm": 38.7
+    }
+  }
+]

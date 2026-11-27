@@ -1,0 +1,36 @@
+{
+  "splitting_strategy": "GroupShuffleSplit",
+  "group_key": "speaker_id",
+  "random_seed": 42,
+  "total_records": 5245,
+  "total_speakers": 250,
+  "splits": {
+    "train": {
+      "records": 3706,
+      "speakers": 174,
+      "percentage_records": 70.66,
+      "final_score_mean": 6.874,
+      "final_score_std": 0.591
+    },
+    "val": {
+      "records": 776,
+      "speakers": 38,
+      "percentage_records": 14.8,
+      "final_score_mean": 6.919,
+      "final_score_std": 0.596
+    },
+    "test": {
+      "records": 763,
+      "speakers": 38,
+      "percentage_records": 14.55,
+      "final_score_mean": 6.903,
+      "final_score_std": 0.585
+    }
+  },
+  "leakage_audit": {
+    "train_val_speaker_overlap": 0,
+    "train_test_speaker_overlap": 0,
+    "val_test_speaker_overlap": 0,
+    "speaker_isolation_verified": true
+  }
+}

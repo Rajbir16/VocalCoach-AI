@@ -1,0 +1,29 @@
+{
+  "regression_tuning": {
+    "best_params": {
+      "max_depth": 16,
+      "min_samples_leaf": 1,
+      "min_samples_split": 2,
+      "n_estimators": 140
+    },
+    "cv_best_score_neg_mae": -0.0645,
+    "val_metrics": {
+      "MAE": 0.0565,
+      "RMSE": 0.0974,
+      "R2": 0.9733
+    }
+  },
+  "classification_tuning": {
+    "best_params": {
+      "learning_rate": 0.08,
+      "max_depth": 4,
+      "n_estimators": 100
+    },
+    "cv_best_score_accuracy": 0.9879,
+    "val_metrics": {
+      "Accuracy": 0.9948,
+      "Macro_F1": 0.9959,
+      "Weighted_F1": 0.9948
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "dataset": "features_extracted.csv",
+  "total_records": 5245,
+  "total_columns": 24,
+  "feature_groups": {
+    "identifiers": [
+      "response_id",
+      "speaker_id"
+    ],
+    "demographic_context": [
+      "age",
+      "gender_M",
+      "device_mobile",
+      "env_home",
+      "env_lab",
+      "env_outdoor"
+    ],
+    "raw_acoustic": [
+      "duration_sec",
+      "noise_level",
+      "energy",
+      "pitch",
+      "mfcc_mean",
+      "mfcc_std",
+      "completeness"
+    ],
+    "engineered_acoustic": [
+      "snr_proxy",
+      "clarity_index",
+      "pitch_energy_ratio",
+      "mfcc_spread",
+      "pace_proxy"
+    ],
+    "target_labels": [
+      "final_score",
+      "accuracy",
+      "fluency",
+      "prosodic"
+    ]
+  }
+}

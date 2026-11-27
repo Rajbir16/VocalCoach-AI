@@ -1,0 +1,136 @@
+{
+  "phase": "Phase 8 \u2014 Final Test Set Evaluation",
+  "test_set_size": 763,
+  "test_set_speakers": 38,
+  "regression": {
+    "MAE": 0.0608,
+    "RMSE": 0.1083,
+    "R2": 0.9657
+  },
+  "classification": {
+    "Accuracy": 0.983,
+    "Precision_macro": 0.8903,
+    "Recall_macro": 0.9847,
+    "Macro_F1": 0.9208,
+    "Weighted_F1": 0.9832,
+    "classification_report": {
+      "4": {
+        "precision": 0.9903846153846154,
+        "recall": 0.9951690821256038,
+        "f1-score": 0.9927710843373494,
+        "support": 207.0
+      },
+      "5": {
+        "precision": 0.9710144927536232,
+        "recall": 0.988929889298893,
+        "f1-score": 0.979890310786106,
+        "support": 271.0
+      },
+      "6": {
+        "precision": 0.9902912621359223,
+        "recall": 0.966824644549763,
+        "f1-score": 0.9784172661870504,
+        "support": 211.0
+      },
+      "7": {
+        "precision": 1.0,
+        "recall": 0.9726027397260274,
+        "f1-score": 0.9861111111111112,
+        "support": 73.0
+      },
+      "8": {
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1-score": 0.6666666666666666,
+        "support": 1.0
+      },
+      "accuracy": 0.9829619921363041,
+      "macro avg": {
+        "precision": 0.8903380740548321,
+        "recall": 0.9847052711400573,
+        "f1-score": 0.9207712878176567,
+        "support": 763.0
+      },
+      "weighted avg": {
+        "precision": 0.9837562244187771,
+        "recall": 0.9829619921363041,
+        "f1-score": 0.9831621358114174,
+        "support": 763.0
+      }
+    }
+  },
+  "error_analysis": {
+    "top_10_worst": [
+      {
+        "speaker_id": "SPK026",
+        "final_score": 6.67,
+        "predicted_score": 6.127571428571432,
+        "abs_error": 0.5424285714285677
+      },
+      {
+        "speaker_id": "SPK034",
+        "final_score": 7.67,
+        "predicted_score": 7.224000000000012,
+        "abs_error": 0.4459999999999882
+      },
+      {
+        "speaker_id": "SPK056",
+        "final_score": 5.67,
+        "predicted_score": 6.113142857142862,
+        "abs_error": 0.4431428571428624
+      },
+      {
+        "speaker_id": "SPK198",
+        "final_score": 7.0,
+        "predicted_score": 7.4379285714285714,
+        "abs_error": 0.43792857142857144
+      },
+      {
+        "speaker_id": "SPK220",
+        "final_score": 6.67,
+        "predicted_score": 7.096785714285718,
+        "abs_error": 0.4267857142857183
+      },
+      {
+        "speaker_id": "SPK016",
+        "final_score": 6.33,
+        "predicted_score": 6.730499999999992,
+        "abs_error": 0.4004999999999921
+      },
+      {
+        "speaker_id": "SPK025",
+        "final_score": 7.33,
+        "predicted_score": 6.934142857142853,
+        "abs_error": 0.3958571428571469
+      },
+      {
+        "speaker_id": "SPK115",
+        "final_score": 6.67,
+        "predicted_score": 6.283500000000009,
+        "abs_error": 0.38649999999999096
+      },
+      {
+        "speaker_id": "SPK016",
+        "final_score": 7.0,
+        "predicted_score": 7.37771428571429,
+        "abs_error": 0.37771428571428967
+      },
+      {
+        "speaker_id": "SPK248",
+        "final_score": 7.33,
+        "predicted_score": 6.9530714285714215,
+        "abs_error": 0.3769285714285786
+      }
+    ],
+    "mean_abs_error": 0.0608,
+    "std_abs_error": 0.0896,
+    "max_abs_error": 0.5424,
+    "error_by_noise_bin": {
+      "(0.0497, 0.11]": 0.0648,
+      "(0.11, 0.17]": 0.0499,
+      "(0.17, 0.229]": 0.0686,
+      "(0.229, 0.289]": 0.0552,
+      "(0.289, 0.349]": 0.0666
+    }
+  }
+}
