@@ -25,3 +25,16 @@ ENV/
 .coverage
 htmlcov/
 
+# Sensitive student information
+data/metadata/students/
+data/metadata/*.db
+
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# Python environments
+.venv/
+venv/
+
